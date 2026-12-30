@@ -1,0 +1,12 @@
+body{margin:0;background:#e9ecef;color:#1d252d;font:16px/1.5 system-ui,sans-serif}
+main{max-width:640px;margin:auto;padding:16px}
+header{display:flex;justify-content:space-between;align-items:center;border-bottom:6px solid #f2b705}
+.panel{background:#fff;padding:16px;margin:12px 0;border-radius:6px;display:grid;gap:10px}
+input,select,button{font:inherit;padding:9px}
+label{display:grid}.check{display:flex;gap:8px}
+button{background:#f2b705;border:0;border-radius:4px;cursor:pointer}
+.link{background:none;text-decoration:underline}
+.lot{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;background:#343a40;padding:10px}
+.lot button{height:64px;background:#2b8a3e;color:#fff;border:2px solid #fff;border-bottom:0}
+.lot button:disabled{background:#6c757d;cursor:default}
+.lot button[aria-pressed=true]{background:#f2b705;color:#000}
